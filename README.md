@@ -1,4 +1,3 @@
-@'
 # Bank Fraud Detection System
 ### Developed by Adesh
 
